@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ritika Soni's personal portfolio website.">
+  <title>Ritika Soni | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">Ritika<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li><li><a class="nav-contact" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p><h1>Ritika <span>Soni</span></h1>
+        <h2>Frontend Developer</h2>
+        <p class="intro">I enjoy creating clean, responsive and user-friendly websites. I am continuously learning and improving my web development skills through practical projects.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">View My Work</a><a class="button secondary" href="#contact">Get in Touch</a></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative portfolio initials">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="initials">RS</div>
+        <span class="float-tag tag-one">HTML5</span><span class="float-tag tag-two">CSS3</span><span class="float-tag tag-three">Learning every day</span>
+      </div>
+    </section>
+    <section class="section about-section" id="about"><div class="container two-column">
+      <div><p class="eyebrow">GET TO KNOW ME</p><h2 class="section-title">About Me</h2></div>
+      <div class="about-text"><p>My name is <strong>Ritika Soni</strong>. I am an aspiring frontend developer with an interest in designing and building websites. I like turning ideas into simple digital experiences and learning new technologies.</p><p>This portfolio highlights my skills, learning journey and selected projects.</p></div>
+    </div></section>
+    <section class="section container" id="skills"><p class="eyebrow">WHAT I WORK WITH</p><h2 class="section-title">My Skills</h2>
+      <p class="section-lead">Technologies I am learning and using to build web experiences.</p>
+      <ul class="skill-grid"><li><span class="skill-icon">5</span><span>HTML5</span></li><li><span class="skill-icon">3</span><span>CSS3</span></li><li><span class="skill-icon">JS</span><span>JavaScript</span></li><li><span class="skill-icon">Py</span><span>Python</span></li><li><span class="skill-icon">SQL</span><span>SQL</span></li></ul>
+    </section>
+    <section class="section projects-section" id="projects"><div class="container">
+      <p class="eyebrow">SOME THINGS I'VE WORKED ON</p><h2 class="section-title">Featured Projects</h2>
+      <p class="section-lead">A selection of projects that demonstrate my learning and practical skills.</p>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-number">01</div><h3>Personal Portfolio Website</h3><p>A responsive personal website created to introduce myself, showcase my skills and share contact information.</p><div class="project-tags"><span>HTML5</span><span>CSS3</span><span>Responsive Design</span></div></article>
+        <article class="project-card"><div class="project-number">02</div><h3>CampusCare – Complaint Management</h3><p>A college project concept that helps students submit campus complaints and follow their status.</p><div class="project-tags"><span>Web Development</span><span>UI Design</span></div></article>
+      </div>
+    </div></section>
+    <section class="section contact-section" id="contact"><div class="container contact-box">
+      <div><p class="eyebrow">LET'S CONNECT</p><h2 class="section-title">Have a project in mind?</h2><p class="section-lead">I would be happy to connect and learn about new opportunities.</p></div>
+      <div class="contact-links"><a href="mailto:your.email@example.com">your.email@example.com</a><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn Profile ↗</a></div>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><p>© <span id="year"></span> Ritika Soni. All rights reserved.</p><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
